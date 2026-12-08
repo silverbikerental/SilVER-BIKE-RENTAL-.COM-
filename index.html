@@ -3,500 +3,96 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Silver Bike Rentals</title>
-
+<meta name="description" content="Book bikes, scooters and self-drive cars with Indo Bike Rentals and Trimula Self Drive Cars.">
+<title>Indo Rentals | Bikes & Self Drive Cars</title>
 <style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,Helvetica,sans-serif;
-}
-
-body{
-background:#f5f7fa;
-color:#333;
-}
-
-header{
-background:#111827;
-padding:18px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-position:sticky;
-top:0;
-z-index:1000;
-}
-
-header h1{
-color:white;
-}
-
-nav a{
-color:white;
-text-decoration:none;
-margin-left:25px;
-font-weight:bold;
-}
-
-nav a:hover{
-color:#3b82f6;
-}
-
-.hero{
-height:90vh;
-background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1600");
-background-size:cover;
-background-position:center;
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-color:white;
-padding:20px;
-}
-
-.hero h2{
-font-size:55px;
-margin-bottom:20px;
-}
-
-.hero p{
-font-size:22px;
-margin-bottom:30px;
-}
-
-.btn{
-background:#2563eb;
-color:white;
-padding:15px 35px;
-text-decoration:none;
-border-radius:5px;
-font-size:18px;
-display:inline-block;
-}
-
-.btn:hover{
-background:#1d4ed8;
-}
-
-.section{
-padding:70px 8%;
-}
-
-.section h2{
-text-align:center;
-margin-bottom:40px;
-font-size:36px;
-}
-
-.cards{
-display:flex;
-justify-content:center;
-gap:25px;
-flex-wrap:wrap;
-}
-
-.card{
-background:white;
-width:320px;
-border-radius:12px;
-overflow:hidden;
-box-shadow:0 5px 20px rgba(0,0,0,.15);
-transition:.3s;
-}
-
-.card:hover{
-transform:translateY(-8px);
-}
-
-.card img{
-width:100%;
-height:220px;
-object-fit:cover;
-}
-
-.card-content{
-padding:20px;
-}
-
-.card h3{
-margin-bottom:10px;
-}
-
-.price{
-font-size:24px;
-font-weight:bold;
-color:#2563eb;
-margin:10px 0;
-}
-
-.features{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:20px;
-text-align:center;
-}
-
-.feature{
-background:white;
-padding:30px;
-border-radius:10px;
-box-shadow:0 5px 15px rgba(0,0,0,.1);
-}
-
-.booking{
-background:white;
-max-width:700px;
-margin:auto;
-padding:30px;
-border-radius:12px;
-box-shadow:0 5px 20px rgba(0,0,0,.15);
-}
-
-.booking input,
-.booking select,
-.booking textarea{
-width:100%;
-padding:15px;
-margin:12px 0;
-border:1px solid #ccc;
-border-radius:5px;
-}
-
-.booking button{
-width:100%;
-padding:15px;
-background:#2563eb;
-color:white;
-border:none;
-font-size:18px;
-border-radius:5px;
-cursor:pointer;
-}
-
-.booking button:hover{
-background:#1d4ed8;
-}
-
-.contact{
-text-align:center;
-line-height:2;
-font-size:18px;
-}
-
-footer{
-background:#111827;
-color:white;
-padding:30px;
-text-align:center;
-margin-top:50px;
-}
-
-.whatsapp{
-position:fixed;
-bottom:20px;
-right:20px;
-background:#25D366;
-color:white;
-padding:15px 18px;
-border-radius:50%;
-font-size:28px;
-text-decoration:none;
-box-shadow:0 5px 15px rgba(0,0,0,.3);
-}
-
-@media(max-width:768px){
-
-.hero h2{
-font-size:38px;
-}
-
-nav{
-display:none;
-}
-
-}
-
+:root{--navy:#101827;--navy2:#182438;--gold:#f4b942;--cream:#f6f7fb;--ink:#172033;--muted:#667085;--white:#fff;--green:#16834a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.5}
+a{color:inherit;text-decoration:none}.topbar{background:#0b1220;color:#e8edf5;padding:9px 5%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:var(--navy);color:#fff;padding:16px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:10;box-shadow:0 4px 16px #0002}
+.brand{font-weight:900;font-size:22px;letter-spacing:.5px}.brand span{color:var(--gold)}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap;font-size:14px}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(115deg,#101827ed,#101827c9),url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1800&q=85') center/cover;color:white;padding:78px 5% 72px}
+.hero-inner{max-width:1150px;margin:auto}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.08;margin:12px 0;max-width:760px}.hero p{color:#e4e9f1;max-width:650px;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:9px;padding:12px 18px;font-weight:800;cursor:pointer}.btn-gold{background:var(--gold);color:#171717}.btn-light{background:#fff;color:#182438}.btn-dark{background:var(--navy);color:#fff}.btn:hover{filter:brightness(.95)}
+.wrap{max-width:1150px;margin:auto;padding:48px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:22px}.section-head h2{margin:5px 0;font-size:clamp(27px,3vw,36px)}.section-head p{color:var(--muted);margin:0}
+.business-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.business-card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 8px 28px #18243812}.business-card img{width:100%;height:220px;object-fit:cover;display:block}.business-card .pad{padding:22px}.business-card h3{font-size:23px;margin:0 0 5px}.business-card p{color:var(--muted);margin:0 0 16px}
+.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 24px}.toolbar input,.toolbar select{padding:12px 14px;border:1px solid #d7dce5;border-radius:9px;background:white;font-size:14px;min-width:180px;flex:1}
+.vehicle-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.vehicle{background:white;border:1px solid #e8ebf1;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 5px 18px #1824380b}.vehicle .photo{height:155px;background:linear-gradient(135deg,#e8edf5,#d5deeb);display:flex;align-items:center;justify-content:center;color:#667085;font-size:13px;text-align:center;padding:12px}.vehicle .photo img{width:100%;height:100%;object-fit:cover}.vehicle .body{padding:15px;display:flex;flex-direction:column;flex:1}.tag{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#8b5c00;font-weight:800}.vehicle h3{font-size:17px;margin:4px 0 7px}.price{font-weight:900;font-size:19px;color:#14213a;margin:4px 0 12px}.price small{font-size:12px;font-weight:500;color:var(--muted)}.vehicle .btn{margin-top:auto;width:100%;font-size:13px;padding:10px}
+.note{background:#fff7e5;border:1px solid #f5dfaa;color:#684b12;padding:13px 15px;border-radius:10px;font-size:13px;margin:18px 0}
+.band{background:var(--navy);color:white}.band .wrap{padding-top:38px;padding-bottom:38px}.band h2{margin:0 0 8px}.band p{color:#d5dce8;margin:0}
+footer{background:#0b1220;color:#dce3ee;padding:35px 5%}.footer-inner{max-width:1150px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.footer-inner p{margin:5px 0;color:#aeb8c8;font-size:13px}
+.float-wa{position:fixed;right:18px;bottom:18px;background:#1ba85b;color:white;border-radius:50px;padding:13px 17px;font-weight:900;box-shadow:0 5px 20px #0003;z-index:20}
+@media(max-width:850px){.vehicle-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.business-grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}nav{gap:13px}}
+@media(max-width:560px){.vehicle-grid{grid-template-columns:1fr 1fr;gap:10px}.vehicle .photo{height:115px}.vehicle .body{padding:11px}.vehicle h3{font-size:14px}.price{font-size:16px}.hero{padding:55px 5%}.wrap{padding-top:35px;padding-bottom:35px}.topbar{font-size:11px}}
 </style>
-
 </head>
-
 <body>
-
+<div class="topbar"><span>Bike & scooter rentals • Self-drive cars</span><span>Bookings on WhatsApp: +91 74166 71838</span></div>
 <header>
-
-<h1>Silver Bike Rentals</h1>
-
-<nav>
-
-<a href="#">Home</a>
-
-<a href="#bikes">Bikes</a>
-
-<a href="#features">Features</a>
-
-<a href="#booking">Booking</a>
-
-<a href="#contact">Contact</a>
-
-</nav>
-
+  <a class="brand" href="#">INDO <span>RENTALS</span></a>
+  <nav><a href="#businesses">Our Businesses</a><a href="#bikes">Bikes & Scooters</a><a href="#cars">Self-Drive Cars</a><a href="#contact">Contact</a></nav>
 </header>
-
 <section class="hero">
-
-<div>
-
-<h2>Ride Without Limits</h2>
-
-<p>Premium Bike Rentals at Affordable Prices</p>
-
-<a href="#booking" class="btn">Book Now</a>
-
-</div>
-
+  <div class="hero-inner">
+    <div class="eyebrow">Ride your way • Drive your way</div>
+    <h1>Find the right ride for every journey.</h1>
+    <p>Explore two-wheeler rentals from Indo Bike Rentals and self-drive cars from Trimula Self Drive Cars. Choose a vehicle and enquire directly on WhatsApp.</p>
+    <div class="actions"><a class="btn btn-gold" href="#bikes">Explore Bikes</a><a class="btn btn-light" href="#cars">Explore Cars</a></div>
+  </div>
 </section>
-
-<section class="section" id="bikes">
-
-<h2>Popular Bikes</h2>
-
-<div class="cards">
-
-<div class="card">
-
-<img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=800">
-
-<div class="card-content">
-
-<h3>Royal Enfield Classic</h3>
-
-<p>Comfortable touring bike for long rides.</p>
-
-<div class="price">₹999 / Day</div>
-
-</div>
-
-</div>
-
-<div class="card">
-
-<img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?w=800">
-
-<div class="card-content">
-
-<h3>Sports Bike</h3>
-
-<p>Powerful sports bike with excellent performance.</p>
-
-<div class="price">₹1499 / Day</div>
-
-</div>
-
-</div>
-
-<div class="card">
-
-<img src="https://images.unsplash.com/photo-1580310614729-ccd69652491d?w=800">
-
-<div class="card-content">
-
-<h3>Honda Activa</h3>
-
-<p>Perfect scooter for city rides.</p>
-
-<div class="price">₹599 / Day</div>
-
-</div>
-
-</div>
-
-</div>
-
+<section class="wrap" id="businesses">
+  <div class="section-head"><div><div class="eyebrow">Two services, one place</div><h2>Choose your rental</h2><p>Contact the relevant team to check availability and confirm your booking.</p></div></div>
+  <div class="business-grid">
+    <article class="business-card"><img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=80" alt="Motorcycle"><div class="pad"><h3>Indo Bike Rentals</h3><p>Bikes and scooters for your city rides and longer journeys.</p><a class="btn btn-dark" href="#bikes">View bikes & scooters</a></div></article>
+    <article class="business-card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80" alt="Car"><div class="pad"><h3>Trimula Self Drive Cars</h3><p>Self-drive cars including Thar, Fronx, Swift and more. Enquire for availability and rates.</p><a class="btn btn-dark" href="#cars">View cars</a></div></article>
+  </div>
 </section>
-
-<section class="section" id="features">
-
-<h2>Why Choose Us?</h2>
-
-<div class="features">
-
-<div class="feature">
-<h3>✔ Well Maintained Bikes</h3>
-</div>
-
-<div class="feature">
-<h3>✔ Affordable Pricing</h3>
-</div>
-
-<div class="feature">
-<h3>✔ Instant Booking</h3>
-</div>
-
-<div class="feature">
-<h3>✔ 24×7 Support</h3>
-</div>
-
-</div>
-
+<section class="wrap" id="bikes">
+  <div class="section-head"><div><div class="eyebrow">Indo Bike Rentals</div><h2>Bikes & scooters</h2><p>Choose a model to ask about availability and the final rental price.</p></div></div>
+  <div class="note">Prices shown are indicative 24-hour rates where specified. Other models are marked “Enquire for price”. Please confirm the final price, deposit, documents and availability with the rental team before booking.</div>
+  <div class="toolbar"><input id="bikeSearch" type="search" placeholder="Search bikes or scooters..." aria-label="Search bikes"><select id="bikeType" aria-label="Filter bikes"><option value="all">All two-wheelers</option><option value="Scooter">Scooters</option><option value="Commuter">Commuter bikes</option><option value="Sport">Sport bikes</option><option value="Adventure">Adventure & touring</option><option value="Cruiser">Cruisers</option></select></div>
+  <div class="vehicle-grid" id="bikeGrid"></div>
 </section>
-
-<section class="section" id="booking">
-
-<h2>Book Your Bike</h2>
-
-<form class="booking">
-
-<input type="text" placeholder="Full Name" required>
-
-<input type="email" placeholder="Email Address" required>
-
-<input type="tel" placeholder="Phone Number" required>
-
-<select required>
-
-<option>Select Bike</option>
-
-<option>Royal Enfield</option>
-
-<option>Sports Bike</option>
-
-<option>Honda Activa</option>
-
-</select>
-
-<input type="date" required>
-
-<textarea rows="5" placeholder="Additional Requirements"></textarea>
-
-<button type="submit">Submit Booking</button>
-
-</form>
-
+<section class="band"><div class="wrap"><h2>Need a particular model?</h2><p>Message us on WhatsApp. We’ll help you check availability and the current rental rate.</p><div class="actions"><a class="btn btn-gold" href="https://wa.me/917416671838?text=Hello%2C%20I%20want%20to%20enquire%20about%20a%20rental%20vehicle.">Chat on WhatsApp</a></div></div></section>
+<section class="wrap" id="cars">
+  <div class="section-head"><div><div class="eyebrow">Trimula Self Drive Cars</div><h2>Self-drive cars</h2><p>Send an enquiry to confirm the model, dates, rate and availability.</p></div></div>
+  <div class="note">Car rental prices are not listed yet. Each car is marked “Enquire for price” until the current rates are confirmed.</div>
+  <div class="toolbar"><input id="carSearch" type="search" placeholder="Search cars..." aria-label="Search cars"></div>
+  <div class="vehicle-grid" id="carGrid"></div>
 </section>
-
-<section class="section" id="contact">
-
-<h2>Contact Us</h2>
-
-<div class="contact">
-
-<p><strong>Email:</strong> silverbikerentals@gmail.com</p>
-
-<p><strong>Phone:</strong> +91 9876543210</p>
-
-<p><strong>Address:</strong> Hyderabad, Telangana, India</p>
-
-</div>
-
+<section class="wrap" id="contact">
+  <div class="section-head"><div><div class="eyebrow">Let's get you moving</div><h2>Booking & contact</h2><p>WhatsApp us with your selected vehicle and rental dates. Booking is confirmed only after availability and terms are agreed.</p></div></div>
+  <a class="btn btn-dark" href="https://wa.me/917416671838?text=Hello%2C%20I%20want%20to%20make%20a%20rental%20booking%20enquiry.">Send booking enquiry on WhatsApp</a>
 </section>
-
-<footer>
-
-<h3>Silver Bike Rentals</h3>
-
-<p>Affordable • Reliable • Safe</p>
-
-<p>© 2026 Silver Bike Rentals. All Rights Reserved.</p>
-
-</footer>
-
-<a class="whatsapp" href="https://wa.me/919876543210" target="_blank">💬</a>
-
+<footer><div class="footer-inner"><div><strong>INDO RENTALS</strong><p>Indo Bike Rentals • Trimula Self Drive Cars</p></div><div><strong>Contact</strong><p>WhatsApp: +91 74166 71838</p><p>Please confirm vehicle availability, price and rental terms before payment.</p></div><div><p>© <span id="year"></span> Indo Rentals. All rights reserved.</p></div></div></footer>
+<a class="float-wa" href="https://wa.me/917416671838?text=Hello%2C%20I%20have%20a%20rental%20enquiry.">WhatsApp</a>
+<script>
+const bikeData = [
+["Honda Activa 6G","Scooter",549],["Honda Activa 125","Scooter",549],["TVS Jupiter","Scooter",549],["TVS Ntorq 125","Scooter",549],["Suzuki Access 125","Scooter",549],["Suzuki Burgman Street","Scooter",549],["Hero Xoom 110","Scooter",549],["Yamaha Ray ZR 125","Scooter",549],["Ola S1","Scooter",null],["Ather 450X","Scooter",null],
+["Bajaj Pulsar 150","Commuter",750],["Bajaj Pulsar NS125","Sport",650],["Bajaj Pulsar NS160","Sport",null],["Bajaj Pulsar NS200","Sport",1000],["Bajaj Pulsar 220F","Sport",1250],["Bajaj Avenger 160","Cruiser",null],["Bajaj Avenger 220","Cruiser",null],["Bajaj Dominar 250","Sport",null],["Bajaj Dominar 400","Sport",null],["Bajaj Platina 110","Commuter",null],
+["TVS Apache RTR 160","Sport",null],["TVS Apache RTR 180","Sport",null],["TVS Apache RTR 200 4V","Sport",null],["TVS Raider 125","Commuter",null],["TVS Ronin","Cruiser",null],["Hero Splendor Plus","Commuter",null],["Hero Xtreme 125R","Sport",null],["Hero Xpulse 200","Adventure",1550],["Hero Xpulse 200 4V","Adventure",1550],["Hero Glamour","Commuter",null],
+["Yamaha FZ-S","Sport",null],["Yamaha MT-15","Sport",null],["Yamaha R15","Sport",null],["Yamaha FZ-X","Sport",null],["Suzuki Gixxer","Sport",null],["Suzuki Gixxer SF","Sport",null],["KTM Duke 125","Sport",null],["KTM Duke 200","Sport",null],["KTM Duke 250","Sport",null],["KTM RC 200","Sport",null],
+["Royal Enfield Hunter 350","Cruiser",1500],["Royal Enfield Classic 350","Cruiser",1500],["Royal Enfield Bullet 350","Cruiser",1500],["Royal Enfield Meteor 350","Cruiser",1500],["Royal Enfield Himalayan","Adventure",1999],["Royal Enfield Scram 411","Adventure",null],["Royal Enfield Interceptor 650","Cruiser",2750],["Royal Enfield Continental GT 650","Cruiser",2750],["Royal Enfield Super Meteor 650","Cruiser",null],["Royal Enfield Himalayan 450","Adventure",null]
+];
+const carData = [
+["Mahindra Thar","SUV"],["Maruti Suzuki Fronx","SUV"],["Maruti Suzuki Swift","Hatchback"],["Hyundai i20","Hatchback"],["Hyundai Creta","SUV"],["Maruti Suzuki Baleno","Hatchback"],["Maruti Suzuki Brezza","SUV"],["Maruti Suzuki Dzire","Sedan"],["Tata Nexon","SUV"],["Toyota Innova","MPV"],["Kia Sonet","SUV"],["Other cars","Other"]
+];
+function waLink(vehicle,business){const msg=`Hello, I want to enquire about ${vehicle} from ${business}. Please share availability and the final rental price.`;return `https://wa.me/917416671838?text=${encodeURIComponent(msg)}`;}
+function renderBikes(){
+ const q=document.getElementById("bikeSearch").value.toLowerCase(), type=document.getElementById("bikeType").value;
+ const items=bikeData.filter(b=>b[0].toLowerCase().includes(q)&&(type==="all"||b[1]===type));
+ document.getElementById("bikeGrid").innerHTML=items.map(b=>`<article class="vehicle"><div class="photo">Vehicle photo<br><small>Ask us for the current vehicle image</small></div><div class="body"><div class="tag">${b[1]}</div><h3>${b[0]}</h3><div class="price">${b[2]===null?"Enquire for price":`₹${b[2].toLocaleString("en-IN")} <small>/ 24 hours</small>`}</div><a class="btn btn-dark" target="_blank" rel="noopener" href="${waLink(b[0],"Indo Bike Rentals")}">Enquire on WhatsApp</a></div></article>`).join("")||"<p>No matching bikes found.</p>";
+}
+function renderCars(){
+ const q=document.getElementById("carSearch").value.toLowerCase();
+ const items=carData.filter(c=>c[0].toLowerCase().includes(q));
+ document.getElementById("carGrid").innerHTML=items.map(c=>`<article class="vehicle"><div class="photo">Car photo<br><small>Ask us for the current vehicle image</small></div><div class="body"><div class="tag">${c[1]}</div><h3>${c[0]}</h3><div class="price">Enquire for price</div><a class="btn btn-dark" target="_blank" rel="noopener" href="${waLink(c[0],"Trimula Self Drive Cars")}">Enquire on WhatsApp</a></div></article>`).join("")||"<p>No matching cars found.</p>";
+}
+document.getElementById("bikeSearch").addEventListener("input",renderBikes);
+document.getElementById("bikeType").addEventListener("change",renderBikes);
+document.getElementById("carSearch").addEventListener("input",renderCars);
+document.getElementById("year").textContent=new Date().getFullYear();
+renderBikes();renderCars();
+</script>
 </body>
 </html>
-<section class="section" id="contact">
-
-<h2>Contact Us</h2>
-
-<div class="contact">
-
-<p><strong>📞 Phone:</strong>
-<a href="tel:+917416671838">+91 7416671838</a>
-</p>
-
-<p><strong>📍 Address:</strong><br>
-Silver Bike Rentals<br>
-Rai Ashiyana Apartments<br>
-Nagpur, Maharashtra
-</p>
-
-<p><strong>📧 Email:</strong>
-<a href="mailto:silverbikerentals@gmail.com">
-silverbikerentals@gmail.com
-</a>
-</p>
-
-<p>
-<a class="btn"
-href="https://maps.google.com/?q=Rai+Ashiyana+Apartments+Nagpur+Maharashtra"
-target="_blank">
-View on Google Maps
-</a>
-</p>
-
-</div>
-
-</section>
-<a class="whatsapp"
-href="https://wa.me/917416671838"
-target="_blank">
-💬
-</a>
-<script>
-const names=[
-"Rahul","Amit","Priya","Neha","Rohit","Vikram","Arjun","Sahil",
-"Pooja","Sneha","Karan","Ankit","Deepak","Aditya","Nikhil",
-"Manish","Riya","Asha","Akash","Varun"
-];
-
-const comments=[
-"Excellent service. The bike was clean and comfortable.",
-"Affordable prices and friendly staff.",
-"Booking was very easy.",
-"Highly recommended for tourists.",
-"The bike was in excellent condition.",
-"Very professional service.",
-"Great experience. Will rent again.",
-"Smooth pickup and return process.",
-"Best bike rental service in the area.",
-"Fast response and quality bikes."
-];
-
-let shown=0;
-
-function loadMoreReviews(){
-
-    const container=document.getElementById("reviewContainer");
-
-    for(let i=0;i<12;i++){
-
-        const card=document.createElement("div");
-
-        card.className="review-card";
-
-        const stars="★★★★★";
-
-        const name=names[Math.floor(Math.random()*names.length)];
-
-        const review=comments[Math.floor(Math.random()*comments.length)];
-
-        card.innerHTML=`
-        <h4>${name}</h4>
-        <div style="color:orange">${stars}</div>
-        <p>${review}</p>
-        `;
-
-        container.appendChild(card);
-    }
-
-    shown+=12;
-}
-
-loadMoreReviews();
-</script>
